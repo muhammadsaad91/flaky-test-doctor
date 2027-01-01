@@ -1,0 +1,18 @@
+{
+  "name": "flaky-test-doctor",
+  "version": "0.1.0",
+  "description": "Runs a flaky Playwright test many times, compares the passes with the failures, and tells you what was different.",
+  "license": "MIT",
+  "author": "Muhammad Saad",
+  "repository": "github:muhammadsaad91/flaky-test-doctor",
+  "keywords": ["playwright", "flaky-tests", "testing", "qa", "test-automation", "claude-code", "ai-testing"],
+  "bin": { "flaky-test-doctor": "skills/flaky-test-doctor/scripts/flaky-test-doctor.cjs" },
+  "files": ["skills"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node skills/flaky-test-doctor/scripts/flaky-test-doctor.cjs demo/tests/shop.spec.js:10 --runs 12 -- --config demo/playwright.config.js"
+  },
+  "peerDependencies": { "@playwright/test": ">=1.42" },
+  "devDependencies": { "@playwright/test": "^1.42.0" }
+}
